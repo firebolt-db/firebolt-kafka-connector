@@ -1,26 +1,26 @@
 {
   "at_least_once-sql": {
-    "commit_sha": "ae7c7c83621acc55e916f7013e79c9fa74656567",
-    "timestamp": "2026-12-21T17:13:36.338172Z",
+    "commit_sha": "a3099ecb55e6476b181ec7d8b9cf85ee9ba917c6",
+    "timestamp": "2026-12-22T14:39:25.003352Z",
     "duration_seconds": 10.0,
-    "total_records_produced": 524000,
-    "produce_rate_records_per_sec": 52369,
-    "produce_throughput_mb_per_sec": 12.8,
-    "ingest_duration_seconds": 40.1,
-    "ingest_rate_records_per_sec": 13067,
-    "ingest_throughput_mb_per_sec": 3.2,
+    "total_records_produced": 963000,
+    "produce_rate_records_per_sec": 96214,
+    "produce_throughput_mb_per_sec": 23.5,
+    "ingest_duration_seconds": 55.1,
+    "ingest_rate_records_per_sec": 17476,
+    "ingest_throughput_mb_per_sec": 4.3,
     "record_size_bytes": 256
   },
   "exactly_once-sql": {
-    "commit_sha": "ae7c7c83621acc55e916f7013e79c9fa74656567",
-    "timestamp": "2026-12-21T17:15:45.283121Z",
+    "commit_sha": "a3099ecb55e6476b181ec7d8b9cf85ee9ba917c6",
+    "timestamp": "2026-12-22T14:42:39.024065Z",
     "duration_seconds": 10.0,
-    "total_records_produced": 895000,
-    "produce_rate_records_per_sec": 89447,
-    "produce_throughput_mb_per_sec": 21.8,
-    "ingest_duration_seconds": 115.3,
-    "ingest_rate_records_per_sec": 7764,
-    "ingest_throughput_mb_per_sec": 1.9,
+    "total_records_produced": 1850000,
+    "produce_rate_records_per_sec": 184850,
+    "produce_throughput_mb_per_sec": 45.1,
+    "ingest_duration_seconds": 180.3,
+    "ingest_rate_records_per_sec": 10257,
+    "ingest_throughput_mb_per_sec": 2.5,
     "record_size_bytes": 256
   }
 }
